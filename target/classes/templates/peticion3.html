@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Petición 3</title>
+</head>
+<body>
+
+<h1>Lista de Todos los Cursos</h1>
+
+<table border="1">
+    <tr>
+        <th>Nombre</th>
+        <th>Duración</th>
+        <th>Profesor</th>
+    </tr>
+
+    <tr th:each="c : ${cursos}">
+        <td th:text="${c.nombreCurso}"></td>
+        <td th:text="${c.duracion}"></td>
+        <td th:text="${c.profesor}"></td>
+    </tr>
+</table>
+
+<h2>Lista de Profesores</h2>
+
+<ul>
+    <li th:each="p : ${profesores}" th:text="${p}"></li>
+</ul>
+
+</body>
+</html>

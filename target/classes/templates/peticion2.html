@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Petición 2</title>
+</head>
+<body>
+
+<h1>Estadísticas de los Cursos</h1>
+
+<ul>
+    <li><strong>Conteo:</strong> <span th:text="${conteo}"></span></li>
+    <li><strong>Suma total:</strong> <span th:text="${suma}"></span></li>
+    <li><strong>Promedio:</strong> <span th:text="${promedio}"></span></li>
+    <li><strong>Duración máxima:</strong> <span th:text="${max}"></span></li>
+    <li><strong>Duración mínima:</strong> <span th:text="${min}"></span></li>
+</ul>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Petición 5</title>
+</head>
+<body>
+
+<h1>Curso con Mayor Duración</h1>
+
+<div th:if="${cursoMayor != null}">
+    <p><strong>Nombre:</strong> <span th:text="${cursoMayor.nombreCurso}"></span></p>
+    <p><strong>Duración:</strong> <span th:text="${cursoMayor.duracion}"></span> horas</p>
+    <p><strong>Profesor:</strong> <span th:text="${cursoMayor.profesor}"></span></p>
+</div>
+
+<div th:if="${cursoMayor == null}">
+    <p>No hay cursos registrados.</p>
+</div>
+
+</body>
+</html>
